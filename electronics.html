@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DropLab — Electronics</title>
+
+  <!-- 🔒 Security Meta Tags -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https:; script-src 'self'; style-src 'self' 'unsafe-inline'; upgrade-insecure-requests">
+  <meta http-equiv="X-Frame-Options" content="DENY">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="https://thumbs.dreamstime.com/b/white-beaker-experiment-icon-logo-dark-background-beaker-experiment-icon-logo-dark-background-132813692.jpg">
+
+  <style>
+    body {margin:0;font-family:'Segoe UI',sans-serif;background:#111;color:#fff;}
+    header {background:#000;padding:16px 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;}
+    .brand a {display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit;}
+    .brand img {height:40px;}
+    .brand h1 {margin:0;font-size:20px;}
+    nav {display:flex;gap:16px;flex-wrap:wrap;}
+    nav a {color:#ccc;text-decoration:none;font-size:14px;}
+    nav a:hover {color:#fff;}
+    .search-bar input {padding:8px 12px;border-radius:6px;border:none;background:#222;color:#fff;width:240px;}
+    .container {max-width:1200px;margin:0 auto;padding:32px 16px;}
+    h2 {font-size:24px;margin-bottom:16px;color:#fff;}
+    .cards {display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px;}
+    .card {background:#1a1a1a;border-radius:12px;overflow:hidden;transition:transform 0.2s ease;text-align:center;cursor:pointer;}
+    .card:hover {transform:scale(1.02);}
+    .card img {width:100%;height:180px;object-fit:cover;display:block;background:#222;}
+    .card-body {padding:16px;}
+    .card-body .title {color:#00b7ff;font-size:16px;font-weight:bold;margin-bottom:8px;}
+    .card-body p {color:#ccc;font-size:14px;margin:4px 0;}
+    footer {background:#000;color:#888;text-align:center;padding:24px;margin-top:40px;}
+    a.card {text-decoration:none;color:inherit;}
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="brand">
+      <a href="index.html">
+        <img src="https://thumbs.dreamstime.com/b/white-beaker-experiment-icon-logo-dark-background-beaker-experiment-icon-logo-dark-background-132813692.jpg" alt="DropLab Logo" />
+        <h1>DropLab</h1>
+      </a>
+    </div>
+    <nav>
+      <a href="index.html#suppliers">Suppliers</a>
+      <a href="index.html#famous">Famous Picks</a> <!-- NEW LINK -->
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+      <!-- Famous Categories -->
+      <a href="shoes.html">Shoes</a>
+      <a href="hoodies.html">Hoodies</a>
+      <a href="streetwear.html">Streetwear</a>
+      <a href="electronics.html">Electronics</a>
+    </nav>
+    <div class="search-bar">
+      <input id="searchInput" type="text" placeholder="Search Category" />
+    </div>
+  </header>
+
+  <!-- Electronics Page -->
+  <section class="container">
+    <h2>Electronics</h2>
+    <p>Explore top electronics brands curated for buyers and suppliers.</p>
+
+    <div class="cards">
+      <!-- Apple -->
+      <a href="apple-suppliers.html" class="card">
+        <img src="https://www.shutterstock.com/image-vector/earphones-wireless-headphones-icon-set-600nw-2472497193.jpg" alt="Apple"/>
+        <div class="card-body">
+          <div class="title">Apple</div>
+          <p>Supplier Price Range: $80–$150</p>
+        </div>
+      </a>
+
+      <!-- Samsung -->
+      <a href="samsung-suppliers.html" class="card">
+        <img src="https://www.shutterstock.com/image-vector/earphones-wireless-headphones-icon-set-600nw-2472497193.jpg" alt="Samsung"/>
+        <div class="card-body">
+          <div class="title">Samsung</div>
+          <p>Supplier Price Range: $70–$140</p>
+        </div>
+      </a>
+
+      <!-- Sony -->
+      <a href="sony-suppliers.html" class="card">
+        <img src="https://www.shutterstock.com/image-vector/earphones-wireless-headphones-icon-set-600nw-2472497193.jpg" alt="Sony"/>
+        <div class="card-body">
+          <div class="title">Sony</div>
+          <p>Supplier Price Range: $60–$120</p>
+        </div>
+      </a>
+
+      <!-- Beats -->
+      <a href="beats-suppliers.html" class="card">
+        <img src="https://www.shutterstock.com/image-vector/earphones-wireless-headphones-icon-set-600nw-2472497193.jpg" alt="Beats"/>
+        <div class="card-body">
+          <div class="title">Beats</div>
+          <p>Supplier Price Range: $50–$100</p>
+        </div>
+      </a>
+
+      <!-- JBL -->
+      <a href="jbl-suppliers.html" class="card">
+        <img src="https://www.shutterstock.com/image-vector/earphones-wireless-headphones-icon-set-600nw-2472497193.jpg" alt="JBL"/>
+        <div class="card-body">
+          <div class="title">JBL</div>
+          <p>Supplier Price Range: $40–$80</p>
+        </div>
+      </a>
+
+      <!-- Bose -->
+      <a href="bose-suppliers.html" class="card">
+        <img src="https://www.shutterstock.com/image-vector/earphones-wireless-headphones-icon-set-600nw-2472497193.jpg" alt="Bose"/>
+        <div class="card-body">
+          <div class="title">Bose</div>
+          <p>Supplier Price Range: $60–$110</p>
+        </div>
+      </a>
+
+      <!-- Logitech -->
+      <a href="logitech-suppliers.html" class="card">
+        <img src="https://www.shutterstock.com/image-vector/earphones-wireless-headphones-icon-set-600nw-2472497193.jpg" alt="Logitech"/>
+        <div class="card-body">
+          <div class="title">Logitech</div>
+          <p>Supplier Price Range: $25–$60</p>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer><p>© 2025 DropLab — Supplier Network</p></footer>
+
+  <!-- Secure Search Script -->
+  <script>
+    const searchInput = document.getElementById('searchInput');
+    searchInput.addEventListener('keypress', (e) => {
+      if (e.key === 'Enter') {
+        let term = searchInput.value.trim().toLowerCase();
+        // sanitize: allow only letters, numbers, spaces
+        term = term.replace(/[^a-z0-9 ]/gi, '');
+        if(term){
+          window.location.href = `index.html#suppliers`;
+        }
+      }
+    });
+  </script>
+</body>
+</html>

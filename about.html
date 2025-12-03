@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DropLab — About Us</title>
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="https://thumbs.dreamstime.com/b/white-beaker-experiment-icon-logo-dark-background-beaker-experiment-icon-logo-dark-background-132813692.jpg">
+  <style>
+    body {margin:0;font-family:'Segoe UI',sans-serif;background:#111;color:#fff;}
+    header {background:#000;padding:16px 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;}
+    .brand a {display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit;}
+    .brand img {height:40px;}
+    .brand h1 {margin:0;font-size:20px;}
+    nav {display:flex;gap:16px;flex-wrap:wrap;}
+    nav a {color:#ccc;text-decoration:none;font-size:14px;}
+    nav a:hover {color:#fff;}
+    .search-bar input {padding:8px 12px;border-radius:6px;border:none;background:#222;color:#fff;width:240px;}
+    .container {max-width:800px;margin:0 auto;padding:32px 16px;}
+    h2 {font-size:24px;margin-bottom:16px;color:#fff;}
+    p {line-height:1.6;color:#ccc;margin-bottom:16px;}
+    footer {background:#000;color:#888;text-align:center;padding:24px;margin-top:40px;}
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="brand">
+      <a href="index.html">
+        <img src="https://thumbs.dreamstime.com/b/white-beaker-experiment-icon-logo-dark-background-beaker-experiment-icon-logo-dark-background-132813692.jpg" alt="DropLab Logo" />
+        <h1>DropLab</h1>
+      </a>
+    </div>
+    <nav>
+      <a href="index.html#suppliers">Suppliers</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+      <!-- Famous Categories -->
+      <a href="shoes.html">Shoes</a>
+      <a href="hoodies.html">Hoodies</a>
+      <a href="streetwear.html">Streetwear</a>
+      <a href="electronics.html">Electronics</a>
+    </nav>
+    <div class="search-bar">
+      <input id="searchInput" type="text" placeholder="Search Category" />
+    </div>
+  </header>
+
+  <!-- About Us Content -->
+  <section class="container">
+    <h2>About Us</h2>
+    <p><strong>Our Mission:</strong> DropLab is built to connect buyers with trusted suppliers across footwear, hoodies, streetwear, and electronics. We aim to make supplier discovery simple, transparent, and scalable.</p>
+    <p><strong>Our Vision:</strong> To create a professional marketplace where every category is easy to navigate, every brand is represented clearly, and every supplier link works seamlessly.</p>
+    <p><strong>Our Story:</strong> DropLab started as a simple hub and is evolving into a full supplier network. With each category expanded, we’re building a platform that feels like a true marketplace.</p>
+  </section>
+
+  <!-- Footer -->
+  <footer><p>© 2025 DropLab — Supplier Network</p></footer>
+
+  <!-- Search Script -->
+  <script>
+    const searchInput = document.getElementById('searchInput');
+    searchInput.addEventListener('keypress', (e) => {
+      if (e.key === 'Enter') {
+        const term = searchInput.value.trim().toLowerCase();
+        if(term){
+          window.location.href = `index.html#suppliers`;
+        }
+      }
+    });
+  </script>
+</body>
+</html>
